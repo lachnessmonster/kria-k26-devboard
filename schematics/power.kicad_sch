@@ -1047,245 +1047,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "kria-k26-devboard:C_100n_50V_0402"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 20.32 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "C_100n_50V_0402"
-				(at 20.32 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "kria-k26-devboard-footprints:C_0402_1005Metric"
-				(at 20.32 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Datasheet" "https://www.murata.com/products/productdetail?partno=GRM155R71H104KE14%23"
-				(at 20.32 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Description" "SMT Multilayer Ceramic Capacitor, 0.1 µF, 50 V, 0402 [1005 Metric], ± 10%, X7R, GRM Series"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "GRM155R71H104KE14D"
-				(at 20.32 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Manufacturer" "Murata"
-				(at 20.32 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "License" "Apache-2.0"
-				(at 20.32 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Author" "Antmicro"
-				(at 20.32 -25.4 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Val" "100n"
-				(at 20.32 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Voltage" "50V"
-				(at 20.32 -27.94 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Dielectric" ""
-				(at 20.32 -30.48 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "ki_keywords" "0402, SMT, CAPACITOR, PASSIVE"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_100n_50V_0402_0_1"
-				(polyline
-					(pts
-						(xy 2.032 -1.524) (xy 2.032 1.524)
-					)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.048 -1.524) (xy 3.048 1.524)
-					)
-					(stroke
-						(width 0.3302)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_100n_50V_0402_1_1"
-				(pin passive line
-					(at 0 0 0)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "kria-k26-devboard:GND"
 			(power global)
 			(pin_numbers
@@ -1313,7 +1074,7 @@
 				)
 			)
 			(property "Value" "GND"
-				(at 8.89 -5.08 0)
+				(at -2.032 -4.826 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2638,7 +2399,7 @@
 	)
 	(text "Mode setting - always PWM, \nVCC generated internally"
 		(exclude_from_sim no)
-		(at 94.488 100.33 0)
+		(at 93.98 100.33 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -2648,7 +2409,7 @@
 	)
 	(text "Ceramic, 16V"
 		(exclude_from_sim no)
-		(at 212.09 50.546 0)
+		(at 212.09 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2658,7 +2419,7 @@
 	)
 	(text "EN threshold is ~1.25V, \nso min VIN is ~3.8V"
 		(exclude_from_sim no)
-		(at 53.34 93.218 0)
+		(at 53.34 92.71 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -2668,7 +2429,7 @@
 	)
 	(text "Voltage setting\nVOUT = 1.2 * (1 + 100/31.6) = 4.997V"
 		(exclude_from_sim no)
-		(at 253.492 100.838 0)
+		(at 254 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2678,7 +2439,7 @@
 	)
 	(text "Input decoupling caps"
 		(exclude_from_sim no)
-		(at 70.104 25.908 0)
+		(at 69.85 25.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2686,9 +2447,9 @@
 		)
 		(uuid "4ca06d19-13fe-49de-8045-47e4323c4c2a")
 	)
-	(text "~450 kHz"
+	(text "~450 kHz switching frequency"
 		(exclude_from_sim no)
-		(at 91.694 125.222 0)
+		(at 80.01 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2698,7 +2459,7 @@
 	)
 	(text "~8A limit"
 		(exclude_from_sim no)
-		(at 207.01 69.596 0)
+		(at 207.01 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2708,7 +2469,7 @@
 	)
 	(text "Ceramic, 50V"
 		(exclude_from_sim no)
-		(at 78.74 53.086 0)
+		(at 78.74 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2718,7 +2479,7 @@
 	)
 	(text "Output decoupling caps"
 		(exclude_from_sim no)
-		(at 218.694 27.178 0)
+		(at 218.44 26.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2728,7 +2489,7 @@
 	)
 	(text "5V"
 		(exclude_from_sim no)
-		(at 35.56 162.052 0)
+		(at 35.56 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2737,9 +2498,9 @@
 		)
 		(uuid "cb1bb7d3-16dd-47e7-b04d-9dfd42b5cc27")
 	)
-	(text "Reverse polarity protection"
+	(text "Ideal Diode"
 		(exclude_from_sim no)
-		(at 90.424 187.706 0)
+		(at 101.6 186.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2749,7 +2510,7 @@
 	)
 	(text "Loop compensation circuit"
 		(exclude_from_sim no)
-		(at 227.33 125.984 0)
+		(at 227.33 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2759,7 +2520,7 @@
 	)
 	(text "~13A inductor limit"
 		(exclude_from_sim no)
-		(at 177.8 125.222 0)
+		(at 177.8 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3785,7 +3546,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 67.31) (xy 110.49 67.31)
+			(xy 49.53 67.31) (xy 110.49 67.31)
 		)
 		(stroke
 			(width 0)
@@ -4015,7 +3776,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 31.75) (xy 64.77 31.75)
+			(xy 25.4 31.75) (xy 64.77 31.75)
 		)
 		(stroke
 			(width 0)
@@ -4233,6 +3994,46 @@
 		)
 		(uuid "febb2911-f9d7-415b-aded-7b06f4544eed")
 	)
+	(label "DC_IN_SAFE"
+		(at 25.4 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "21c2975b-551a-429d-a346-36c4fc61b9e9")
+	)
+	(label "DC_IN_SAFE"
+		(at 49.53 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2a4a5aba-d92f-4a7a-b06b-35bbb1f272f5")
+	)
+	(label "DC_IN_SAFE"
+		(at 152.4 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ad27211b-2512-44f9-97f6-94c3db512e14")
+	)
+	(label "DC_IN"
+		(at 48.26 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bde43a4c-e317-4052-947b-eaffc0ffc998")
+	)
 	(global_label "SOM_5V0"
 		(shape input)
 		(at 247.65 31.75 0)
@@ -4280,39 +4081,6 @@
 				(justify left)
 			)
 		)
-	)
-	(hierarchical_label "DC_MAIN_BUS"
-		(shape output)
-		(at 53.34 67.31 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0f842f22-9f53-488a-b991-43f51df051ec")
-	)
-	(hierarchical_label "DC_MAIN_BUS"
-		(shape output)
-		(at 152.4 154.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "52734973-5a4c-4787-a758-c21abe42e8ce")
-	)
-	(hierarchical_label "DC_MAIN_BUS"
-		(shape output)
-		(at 34.29 31.75 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f10ea33b-96a0-4706-a263-fa9503965fa5")
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -4490,7 +4258,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0fa9ba9c-4e17-4498-ab40-048b51b5c4b8")
-		(property "Reference" "#PWR0283"
+		(property "Reference" "#PWR283"
 			(at 186.69 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -4550,7 +4318,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0283")
+					(reference "#PWR283")
 					(unit 1)
 				)
 			)
@@ -4577,7 +4345,7 @@
 				)
 			)
 		)
-		(property "Value" "AON6242"
+		(property "Value" ""
 			(at 120.65 24.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4820,10 +4588,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "24f364bb-d67d-4a15-a4e0-a1c4d8a53027")
 		(property "Reference" "U33"
-			(at 146.05 121.92 0)
+			(at 147.066 85.852 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4833,7 +4600,7 @@
 			)
 		)
 		(property "Value" "TPS552882RPMR"
-			(at 146.05 124.46 0)
+			(at 147.066 88.392 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4842,7 +4609,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RPM0026A-MFG"
+		(property "Footprint" "lachs_lib_kicad:RPM0026A-MFG"
 			(at 189.992 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4975,7 +4742,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2dc381fc-6c52-4a5d-8ecc-bf8e781b1aea")
-		(property "Reference" "#PWR0274"
+		(property "Reference" "#PWR274"
 			(at 74.93 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5035,7 +4802,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0274")
+					(reference "#PWR274")
 					(unit 1)
 				)
 			)
@@ -5215,7 +4982,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f0ae87f-810b-4a3c-bc67-ae0f8f9015cf")
-		(property "Reference" "#PWR0287"
+		(property "Reference" "#PWR287"
 			(at 207.01 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5275,7 +5042,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0287")
+					(reference "#PWR287")
 					(unit 1)
 				)
 			)
@@ -5292,7 +5059,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "327bf8b1-7e04-4ea8-978f-5aceb0caed52")
-		(property "Reference" "#PWR0271"
+		(property "Reference" "#PWR271"
 			(at 54.61 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5352,7 +5119,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0271")
+					(reference "#PWR271")
 					(unit 1)
 				)
 			)
@@ -5523,6 +5290,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 92.71 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "458e385e-3607-41b8-8f72-1d5d417eb1ec")
+		(property "Reference" "C285"
+			(at 95.25 165.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 95.25 167.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 92.71 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2ff024bc-41f6-4c0e-9a12-3b2f5e463c55")
+		)
+		(pin "1"
+			(uuid "ae9c1267-d880-4efa-8955-cc12a63eb658")
+		)
+		(instances
+			(project "kria-k26-devboard"
+				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
+					(reference "C285")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 113.03 187.96 0)
 		(unit 1)
@@ -5534,7 +5383,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4e455b14-d191-47be-872d-c91899cdb2e2")
-		(property "Reference" "#PWR0249"
+		(property "Reference" "#PWR249"
 			(at 113.03 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -5546,14 +5395,13 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 115.57 189.2299 0)
+			(at 113.03 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -5595,7 +5443,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0249")
+					(reference "#PWR249")
 					(unit 1)
 				)
 			)
@@ -5612,7 +5460,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e90bfba-4bb9-4899-870c-7b6de4156358")
-		(property "Reference" "#PWR0279"
+		(property "Reference" "#PWR279"
 			(at 107.95 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5624,7 +5472,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 107.95 104.394 0)
+			(at 107.95 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5672,7 +5520,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0279")
+					(reference "#PWR279")
 					(unit 1)
 				)
 			)
@@ -5690,26 +5538,28 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ebf417e-e139-4fd9-b77e-799c0695cadd")
-		(property "Reference" "#PWR0248"
-			(at 45.72 179.07 0)
+		(property "Reference" "#PWR248"
+			(at 54.61 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "GND"
-			(at 48.26 173.9899 0)
+			(at 45.72 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -5781,7 +5631,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0248")
+					(reference "#PWR248")
 					(unit 1)
 				)
 			)
@@ -5892,7 +5742,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57334095-a7a1-41d7-87a4-1565205c28dd")
-		(property "Reference" "#PWR0273"
+		(property "Reference" "#PWR273"
 			(at 64.77 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5952,7 +5802,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0273")
+					(reference "#PWR273")
 					(unit 1)
 				)
 			)
@@ -5969,7 +5819,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "576d2cf7-69ec-4f49-9d68-236d08da6ee6")
-		(property "Reference" "#PWR0277"
+		(property "Reference" "#PWR277"
 			(at 95.25 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6029,7 +5879,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0277")
+					(reference "#PWR277")
 					(unit 1)
 				)
 			)
@@ -6046,7 +5896,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57ba2551-8eac-47ef-97e9-8315dad85af7")
-		(property "Reference" "#PWR0280"
+		(property "Reference" "#PWR280"
 			(at 107.95 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6058,7 +5908,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 107.95 114.554 0)
+			(at 107.95 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6106,7 +5956,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0280")
+					(reference "#PWR280")
 					(unit 1)
 				)
 			)
@@ -6123,7 +5973,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "58ad92df-fcea-4272-9560-9ed843379f73")
-		(property "Reference" "#PWR0288"
+		(property "Reference" "#PWR288"
 			(at 217.17 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6183,183 +6033,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0288")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "kria-k26-devboard:C_100n_50V_0402")
-		(at 71.12 163.83 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "626a2161-21a0-4f4a-8e56-99a1fe75b8c4")
-		(property "Reference" "C128"
-			(at 73.66 165.1062 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C_100n_50V_0402"
-			(at 71.12 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "kria-k26-devboard-footprints:C_0402_1005Metric"
-			(at 58.42 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/products/productdetail?partno=GRM155R71H104KE14%23"
-			(at 55.88 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Description" "SMT Multilayer Ceramic Capacitor, 0.1 µF, 50 V, 0402 [1005 Metric], ± 10%, X7R, GRM Series"
-			(at 71.12 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM155R71H104KE14D"
-			(at 53.34 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 50.8 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Val" "100n"
-			(at 73.66 167.6463 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 48.26 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 45.72 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 43.18 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Dielectric" ""
-			(at 40.64 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "1"
-			(uuid "b2b463b3-e645-4a4b-a01f-25595b990219")
-		)
-		(pin "2"
-			(uuid "8fadfe30-0eac-4b1a-ac95-44493d25512c")
-		)
-		(instances
-			(project "kria-k26-devboard"
-				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "C128")
+					(reference "#PWR288")
 					(unit 1)
 				)
 			)
@@ -6376,7 +6050,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62717d3f-2b8d-447f-b169-0c82e79806d5")
-		(property "Reference" "#PWR0276"
+		(property "Reference" "#PWR276"
 			(at 85.09 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6436,7 +6110,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0276")
+					(reference "#PWR276")
 					(unit 1)
 				)
 			)
@@ -6617,7 +6291,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b29928f-41d8-4376-a41f-7c313bb981fe")
-		(property "Reference" "#PWR0284"
+		(property "Reference" "#PWR284"
 			(at 189.23 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -6677,7 +6351,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0284")
+					(reference "#PWR284")
 					(unit 1)
 				)
 			)
@@ -6993,7 +6667,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a22005e-d402-4adf-b71c-c602e597ce7f")
-		(property "Reference" "#PWR0286"
+		(property "Reference" "#PWR286"
 			(at 201.93 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -7053,7 +6727,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0286")
+					(reference "#PWR286")
 					(unit 1)
 				)
 			)
@@ -7070,7 +6744,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "93aa7b76-ec6a-4bfb-bb8e-afb653ac84ea")
-		(property "Reference" "#PWR0281"
+		(property "Reference" "#PWR281"
 			(at 128.27 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7130,7 +6804,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0281")
+					(reference "#PWR281")
 					(unit 1)
 				)
 			)
@@ -7527,7 +7201,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9a01c13-d0dc-47f3-81db-00dae4785cb5")
-		(property "Reference" "#PWR0289"
+		(property "Reference" "#PWR289"
 			(at 227.33 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -7587,7 +7261,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0289")
+					(reference "#PWR289")
 					(unit 1)
 				)
 			)
@@ -7605,7 +7279,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa23d3a6-ab14-434f-8826-d368301b766f")
-		(property "Reference" "#PWR0272"
+		(property "Reference" "#PWR272"
 			(at 63.5 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -7665,7 +7339,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0272")
+					(reference "#PWR272")
 					(unit 1)
 				)
 			)
@@ -7776,7 +7450,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7u"
+		(property "Value" "10u"
 			(at 72.39 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7939,7 +7613,7 @@
 				)
 			)
 		)
-		(property "Value" "AON6242"
+		(property "Value" ""
 			(at 113.03 150.876 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8030,7 +7704,7 @@
 				)
 			)
 		)
-		(property "Value" "XAL7070-472M"
+		(property "Value" "4u7"
 			(at 157.48 25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8040,7 +7714,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL7070-XXX"
 			(at 157.48 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -8345,7 +8019,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c7ce7494-cc96-4785-bd14-478669160a2a")
-		(property "Reference" "#PWR0250"
+		(property "Reference" "#PWR250"
 			(at 71.12 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -8357,14 +8031,13 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.088 179.07 0)
+			(at 71.12 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -8406,7 +8079,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0250")
+					(reference "#PWR250")
 					(unit 1)
 				)
 			)
@@ -8424,7 +8097,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c8334582-05c7-43d0-b8d0-8a8d435c5b89")
-		(property "Reference" "#PWR0291"
+		(property "Reference" "#PWR291"
 			(at 240.03 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -8484,7 +8157,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0291")
+					(reference "#PWR291")
 					(unit 1)
 				)
 			)
@@ -8583,7 +8256,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc5620b6-6d08-4b4b-99fb-11b56e15a882")
-		(property "Reference" "#PWR0290"
+		(property "Reference" "#PWR290"
 			(at 227.33 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8643,183 +8316,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0290")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "kria-k26-devboard:C_100n_50V_0402")
-		(at 92.71 163.83 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d0b10303-23ad-4932-bc25-122c77717897")
-		(property "Reference" "C129"
-			(at 95.25 165.1062 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C_100n_50V_0402"
-			(at 92.71 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "kria-k26-devboard-footprints:C_0402_1005Metric"
-			(at 80.01 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/products/productdetail?partno=GRM155R71H104KE14%23"
-			(at 77.47 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Description" "SMT Multilayer Ceramic Capacitor, 0.1 µF, 50 V, 0402 [1005 Metric], ± 10%, X7R, GRM Series"
-			(at 92.71 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM155R71H104KE14D"
-			(at 74.93 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 72.39 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Val" "100n"
-			(at 95.25 167.6463 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 69.85 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 67.31 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 64.77 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Dielectric" ""
-			(at 62.23 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "1"
-			(uuid "b8f8fda3-a493-4f59-b386-dab5bae8cbce")
-		)
-		(pin "2"
-			(uuid "ecfee821-af7d-4fe8-b646-6ffbfc834fcd")
-		)
-		(instances
-			(project "kria-k26-devboard"
-				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "C129")
+					(reference "#PWR290")
 					(unit 1)
 				)
 			)
@@ -8836,7 +8333,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d8819eaa-8c3e-4e59-8085-eb4d951eaf7e")
-		(property "Reference" "#PWR0278"
+		(property "Reference" "#PWR278"
 			(at 97.79 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -8896,7 +8393,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0278")
+					(reference "#PWR278")
 					(unit 1)
 				)
 			)
@@ -9378,7 +8875,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee9cbaae-f958-4741-a739-5c46a45123a1")
-		(property "Reference" "#PWR0270"
+		(property "Reference" "#PWR270"
 			(at 40.64 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -9438,7 +8935,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0270")
+					(reference "#PWR270")
 					(unit 1)
 				)
 			)
@@ -9466,7 +8963,7 @@
 				)
 			)
 		)
-		(property "Value" "AON6242"
+		(property "Value" ""
 			(at 134.112 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9708,7 +9205,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f96ca643-5f4b-4ddb-b525-ec6ea529e247")
-		(property "Reference" "#PWR0282"
+		(property "Reference" "#PWR282"
 			(at 185.42 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9768,7 +9265,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0282")
+					(reference "#PWR282")
 					(unit 1)
 				)
 			)
@@ -9786,7 +9283,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa59835f-f3c8-4c15-8a57-1ea830bdd068")
-		(property "Reference" "#PWR0275"
+		(property "Reference" "#PWR275"
 			(at 74.93 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9846,7 +9343,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0275")
+					(reference "#PWR275")
 					(unit 1)
 				)
 			)
@@ -9863,7 +9360,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd2c2bf6-af33-4e8c-9dfd-45853f69e309")
-		(property "Reference" "#PWR0285"
+		(property "Reference" "#PWR285"
 			(at 196.85 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -9923,7 +9420,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
-					(reference "#PWR0285")
+					(reference "#PWR285")
 					(unit 1)
 				)
 			)
@@ -10006,6 +9503,88 @@
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
 					(reference "C155")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 71.12 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ffb63619-50c5-40f7-8b1b-3916a6ab9716")
+		(property "Reference" "C284"
+			(at 73.66 165.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 73.66 167.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 71.12 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "75ccb63a-3209-4f79-ab14-c762c3b212c2")
+		)
+		(pin "1"
+			(uuid "7bb32839-cf40-4b82-bf5d-2795c0131235")
+		)
+		(instances
+			(project "kria-k26-devboard"
+				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/18a958bf-f192-4ab6-9bc1-09c9b35fca2a"
+					(reference "C284")
 					(unit 1)
 				)
 			)

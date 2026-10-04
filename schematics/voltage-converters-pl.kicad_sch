@@ -1,0 +1,21 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "656c0d8c-8f51-4cea-a70b-78b5c9fe60e1")
+	(paper "A4")
+	(lib_symbols)
+	(text "PL domain"
+		(exclude_from_sim no)
+		(at 90.17 25.4 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "a24b7f3c-8105-467f-95c1-5eb3a06e197a")
+	)
+)

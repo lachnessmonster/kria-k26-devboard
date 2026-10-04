@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "688153bd-dbbf-44ca-a7ff-7b4669226a1d")
-	(paper "A3")
+	(paper "A4")
 	(title_block
 		(title "Kria K26 Devboard")
 		(date "2024-03-26")
@@ -12,6 +12,349 @@
 		(comment 2 "Antmicro Ltd.")
 	)
 	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Logic_LevelTranslator:TXS0102DCU"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -413,245 +756,6 @@
 						)
 					)
 					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "kria-k26-devboard:C_100n_0402"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 20.32 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "C_100n_0402"
-				(at 20.32 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "kria-k26-devboard-footprints:C_0402_1005Metric"
-				(at 20.32 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Datasheet" "https://www.murata.com/products/productdetail?partno=GRM155R61H104KE14%23"
-				(at 20.32 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Description" "SMD Multilayer Ceramic Capacitor, 0.1 µF, 50 V, 0402 [1005 Metric], ± 10%, X5R, GRM Series"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "GRM155R61H104KE14D"
-				(at 20.32 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Manufacturer" "Murata"
-				(at 20.32 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "License" "Apache-2.0"
-				(at 20.32 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Author" "Antmicro"
-				(at 20.32 -25.4 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Val" "100n"
-				(at 20.32 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Voltage" "50V"
-				(at 20.32 -27.94 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Dielectric" "X5R"
-				(at 20.32 -30.48 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "ki_keywords" "0402, SMT, CAPACITOR, PASSIVE, CERAMIC, MLCC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_100n_0402_0_1"
-				(polyline
-					(pts
-						(xy 2.032 -1.524) (xy 2.032 1.524)
-					)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.048 -1.524) (xy 3.048 1.524)
-					)
-					(stroke
-						(width 0.3302)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_100n_0402_1_1"
-				(pin passive line
-					(at 0 0 0)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3881,7 +3985,7 @@
 				)
 			)
 			(property "Value" "GND"
-				(at 8.89 -5.08 0)
+				(at -2.032 -4.826 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3979,209 +4083,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "kria-k26-devboard:PinHeader_1x2_P2.54mm_Drill1.02mm"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 20.32 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "PinHeader_1x2_P2.54mm_Drill1.02mm"
-				(at 20.32 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "kria-k26-devboard-footprints:PinHeader_1x2_P2.54mm_Drill1.02mm"
-				(at 20.32 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Datasheet" "https://www.mouser.com/datasheet/2/181/M20-999-1218971.pdf"
-				(at 20.32 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Description" "Pin Header, Signal, Wire-to-Board, 2.54 mm, 1 Rows, 2 Contacts, Through Hole Straight, KK 254 6373"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "M20-9990246"
-				(at 20.32 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Manufacturer" "Molex"
-				(at 20.32 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Author" "Antmicro"
-				(at 20.32 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "License" "Apache-2.0"
-				(at 20.32 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "ki_keywords" "VERTICAL, THT, HEADER, CONNECTOR, WIRE-BOARD, MALE"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PinHeader_1x2_P2.54mm_Drill1.02mm_1_1"
-				(rectangle
-					(start 4.191 -0.254)
-					(end 3.683 0.254)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 4.191 -2.794)
-					(end 3.683 -2.286)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 5.08 -3.81)
-					(end 2.54 1.27)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5451,7 +5352,7 @@
 	)
 	(text "UART Level Shifter + Connector"
 		(exclude_from_sim no)
-		(at 132.08 112.522 0)
+		(at 60.96 71.12 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -5462,9 +5363,9 @@
 		)
 		(uuid "0eeeaf05-5d9e-46fe-94a8-29419a178fe0")
 	)
-	(text "UART\nRX TX"
+	(text "UART\nTX RX"
 		(exclude_from_sim no)
-		(at 130.302 141.224 90)
+		(at 59.69 99.06 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5474,7 +5375,7 @@
 	)
 	(text "JTAG connector"
 		(exclude_from_sim no)
-		(at 262.636 109.728 0)
+		(at 191.77 67.31 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -5486,78 +5387,82 @@
 		(uuid "f11cc8ba-5264-4132-ba4b-c0ad97549b1d")
 	)
 	(junction
-		(at 232.41 140.97)
+		(at 161.29 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "24003582-d31b-45c8-a9e7-c43440399fd7")
 	)
 	(junction
-		(at 232.41 138.43)
+		(at 161.29 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3800b501-fe1b-4c52-88bf-d0423e75d857")
 	)
 	(junction
-		(at 180.34 125.73)
+		(at 109.22 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5adf5f62-2d9b-465d-ac8e-c56f24889025")
 	)
 	(junction
-		(at 281.94 140.97)
+		(at 210.82 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6467450b-52f2-455a-9b97-505391345390")
 	)
 	(junction
-		(at 232.41 143.51)
+		(at 161.29 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6b507b82-a696-41d5-9b37-720ab1c7b858")
 	)
 	(junction
-		(at 284.48 138.43)
+		(at 213.36 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "952f3c0a-6b50-42e4-ba45-f059fd3a4012")
 	)
 	(junction
-		(at 279.4 143.51)
+		(at 208.28 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a25d0db-b4e6-44cc-a0ae-b5e10c4bd3e3")
 	)
 	(junction
-		(at 232.41 146.05)
+		(at 161.29 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9c3d3ad8-a3ee-4978-b880-158843888a65")
 	)
 	(junction
-		(at 287.02 135.89)
+		(at 215.9 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a5ed2cf3-3844-4d15-843d-356726c9f5ec")
 	)
 	(junction
-		(at 232.41 135.89)
+		(at 161.29 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a7e772c1-395c-4968-b2bc-b3719d8216b5")
 	)
 	(junction
-		(at 253.365 120.65)
+		(at 181.61 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c327e981-9fa7-402f-b11b-43e64242281a")
 	)
 	(no_connect
-		(at 245.11 146.05)
+		(at 163.83 106.68)
+		(uuid "3aa8a650-aeb2-4a7c-aba3-64157f5b1140")
+	)
+	(no_connect
+		(at 173.99 104.14)
 		(uuid "50234244-71f0-4e78-a29d-3d0adabf1374")
 	)
 	(wire
 		(pts
-			(xy 284.48 138.43) (xy 284.48 149.86)
+			(xy 213.36 96.52) (xy 213.36 107.95)
 		)
 		(stroke
 			(width 0)
@@ -5567,7 +5472,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 125.73) (xy 180.34 125.73)
+			(xy 99.06 83.82) (xy 109.22 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5577,7 +5482,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 140.97) (xy 281.94 140.97)
+			(xy 173.99 99.06) (xy 210.82 99.06)
 		)
 		(stroke
 			(width 0)
@@ -5587,7 +5492,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 138.43) (xy 234.95 138.43)
+			(xy 161.29 96.52) (xy 163.83 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5597,7 +5502,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 140.97) (xy 232.41 143.51)
+			(xy 161.29 99.06) (xy 161.29 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5607,7 +5512,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 148.59) (xy 297.18 166.37)
+			(xy 226.06 106.68) (xy 226.06 124.46)
 		)
 		(stroke
 			(width 0)
@@ -5617,7 +5522,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 135.89) (xy 234.95 135.89)
+			(xy 161.29 93.98) (xy 163.83 93.98)
 		)
 		(stroke
 			(width 0)
@@ -5627,7 +5532,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 143.51) (xy 279.4 143.51)
+			(xy 173.99 101.6) (xy 208.28 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5637,7 +5542,7 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 143.51) (xy 279.4 149.86)
+			(xy 208.28 101.6) (xy 208.28 107.95)
 		)
 		(stroke
 			(width 0)
@@ -5647,7 +5552,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 148.59) (xy 289.56 148.59)
+			(xy 226.06 106.68) (xy 218.44 106.68)
 		)
 		(stroke
 			(width 0)
@@ -5657,7 +5562,7 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 140.97) (xy 281.94 149.86)
+			(xy 210.82 99.06) (xy 210.82 107.95)
 		)
 		(stroke
 			(width 0)
@@ -5667,7 +5572,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 133.35) (xy 180.34 133.35)
+			(xy 106.68 91.44) (xy 109.22 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5677,7 +5582,7 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 140.97) (xy 304.165 140.97)
+			(xy 210.82 99.06) (xy 233.68 99.06)
 		)
 		(stroke
 			(width 0)
@@ -5687,7 +5592,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 140.97) (xy 234.95 140.97)
+			(xy 161.29 99.06) (xy 163.83 99.06)
 		)
 		(stroke
 			(width 0)
@@ -5697,7 +5602,7 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 148.59) (xy 289.56 149.86)
+			(xy 218.44 106.68) (xy 218.44 107.95)
 		)
 		(stroke
 			(width 0)
@@ -5707,7 +5612,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 146.05) (xy 234.95 146.05)
+			(xy 161.29 104.14) (xy 163.83 104.14)
 		)
 		(stroke
 			(width 0)
@@ -5717,7 +5622,7 @@
 	)
 	(wire
 		(pts
-			(xy 287.02 135.89) (xy 304.165 135.89)
+			(xy 215.9 93.98) (xy 233.68 93.98)
 		)
 		(stroke
 			(width 0)
@@ -5727,7 +5632,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 153.67) (xy 167.64 160.02)
+			(xy 96.52 111.76) (xy 96.52 118.11)
 		)
 		(stroke
 			(width 0)
@@ -5737,7 +5642,7 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 143.51) (xy 304.165 143.51)
+			(xy 208.28 101.6) (xy 233.68 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5747,7 +5652,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 151.13) (xy 232.41 146.05)
+			(xy 161.29 109.22) (xy 161.29 104.14)
 		)
 		(stroke
 			(width 0)
@@ -5757,7 +5662,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 133.35) (xy 234.95 133.35)
+			(xy 161.29 91.44) (xy 163.83 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5767,7 +5672,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 138.43) (xy 232.41 140.97)
+			(xy 161.29 96.52) (xy 161.29 99.06)
 		)
 		(stroke
 			(width 0)
@@ -5777,7 +5682,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 133.35) (xy 232.41 135.89)
+			(xy 161.29 91.44) (xy 161.29 93.98)
 		)
 		(stroke
 			(width 0)
@@ -5787,7 +5692,17 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 143.51) (xy 232.41 146.05)
+			(xy 68.58 102.87) (xy 71.12 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f31d27b-3b77-4a83-bb65-0d9601b82067")
+	)
+	(wire
+		(pts
+			(xy 161.29 101.6) (xy 161.29 104.14)
 		)
 		(stroke
 			(width 0)
@@ -5797,7 +5712,17 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 143.51) (xy 147.32 142.24)
+			(xy 71.12 102.87) (xy 71.12 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7836e33e-1354-433a-b6cf-ff6d872ba346")
+	)
+	(wire
+		(pts
+			(xy 76.2 101.6) (xy 76.2 100.33)
 		)
 		(stroke
 			(width 0)
@@ -5807,7 +5732,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 143.51) (xy 185.42 143.51)
+			(xy 106.68 101.6) (xy 114.3 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5817,7 +5742,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 120.65) (xy 253.365 120.65)
+			(xy 175.26 77.47) (xy 181.61 77.47)
 		)
 		(stroke
 			(width 0)
@@ -5827,7 +5752,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 139.7) (xy 147.32 138.43)
+			(xy 76.2 97.79) (xy 76.2 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5837,7 +5762,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 125.73) (xy 185.42 125.73)
+			(xy 109.22 83.82) (xy 114.3 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5847,7 +5772,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 133.35) (xy 246.38 133.35)
+			(xy 173.99 91.44) (xy 175.26 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5857,7 +5782,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 135.89) (xy 287.02 135.89)
+			(xy 173.99 93.98) (xy 215.9 93.98)
 		)
 		(stroke
 			(width 0)
@@ -5867,7 +5792,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 125.73) (xy 180.34 133.35)
+			(xy 109.22 83.82) (xy 109.22 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5877,7 +5802,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 143.51) (xy 234.95 143.51)
+			(xy 161.29 101.6) (xy 163.83 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5887,7 +5812,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 138.43) (xy 284.48 138.43)
+			(xy 173.99 96.52) (xy 213.36 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5897,7 +5822,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 143.51) (xy 147.32 143.51)
+			(xy 86.36 101.6) (xy 76.2 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5907,7 +5832,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 138.43) (xy 304.165 138.43)
+			(xy 213.36 96.52) (xy 233.68 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5917,7 +5842,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 125.73) (xy 170.18 128.27)
+			(xy 99.06 83.82) (xy 99.06 86.36)
 		)
 		(stroke
 			(width 0)
@@ -5927,7 +5852,7 @@
 	)
 	(wire
 		(pts
-			(xy 287.02 135.89) (xy 287.02 149.86)
+			(xy 215.9 93.98) (xy 215.9 107.95)
 		)
 		(stroke
 			(width 0)
@@ -5937,7 +5862,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 138.43) (xy 157.48 138.43)
+			(xy 76.2 96.52) (xy 86.36 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5947,7 +5872,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 125.73) (xy 165.1 128.27)
+			(xy 93.98 83.82) (xy 93.98 86.36)
 		)
 		(stroke
 			(width 0)
@@ -5957,7 +5882,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 120.65) (xy 246.38 133.35)
+			(xy 175.26 77.47) (xy 175.26 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5967,7 +5892,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 142.24) (xy 138.43 142.24)
+			(xy 76.2 100.33) (xy 68.58 100.33)
 		)
 		(stroke
 			(width 0)
@@ -5977,7 +5902,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 138.43) (xy 185.42 138.43)
+			(xy 106.68 96.52) (xy 114.3 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5987,7 +5912,7 @@
 	)
 	(wire
 		(pts
-			(xy 253.365 121.92) (xy 253.365 120.65)
+			(xy 181.61 77.47) (xy 181.61 80.01)
 		)
 		(stroke
 			(width 0)
@@ -5997,7 +5922,7 @@
 	)
 	(wire
 		(pts
-			(xy 253.365 120.65) (xy 257.81 120.65)
+			(xy 181.61 77.47) (xy 186.69 77.47)
 		)
 		(stroke
 			(width 0)
@@ -6007,7 +5932,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 148.59) (xy 247.65 148.59)
+			(xy 173.99 106.68) (xy 176.53 106.68)
 		)
 		(stroke
 			(width 0)
@@ -6017,7 +5942,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 125.73) (xy 165.1 125.73)
+			(xy 78.74 83.82) (xy 93.98 83.82)
 		)
 		(stroke
 			(width 0)
@@ -6027,7 +5952,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 135.89) (xy 232.41 138.43)
+			(xy 161.29 93.98) (xy 161.29 96.52)
 		)
 		(stroke
 			(width 0)
@@ -6037,7 +5962,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 139.7) (xy 147.32 139.7)
+			(xy 68.58 97.79) (xy 76.2 97.79)
 		)
 		(stroke
 			(width 0)
@@ -6047,7 +5972,7 @@
 	)
 	(global_label "PS_1V8"
 		(shape input)
-		(at 257.81 120.65 0)
+		(at 186.69 77.47 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6057,7 +5982,7 @@
 		)
 		(uuid "410509c0-ac38-430d-a977-38bdc15c530f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.089 120.5706 0)
+			(at 195.969 77.3906 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6071,7 +5996,7 @@
 	)
 	(global_label "PS_1V8"
 		(shape input)
-		(at 185.42 125.73 0)
+		(at 114.3 83.82 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6081,7 +6006,7 @@
 		)
 		(uuid "ac7b8235-3d3f-43db-984f-fe910a69952c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 194.699 125.6506 0)
+			(at 123.579 83.7406 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6095,7 +6020,7 @@
 	)
 	(global_label "PS_3V3"
 		(shape input)
-		(at 149.86 125.73 180)
+		(at 78.74 83.82 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6105,7 +6030,7 @@
 		)
 		(uuid "ea05c5ac-0681-497e-a710-84e73e4f1b27")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.5743 125.73 0)
+			(at 69.4543 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6119,7 +6044,7 @@
 	)
 	(hierarchical_label "JTAG_TDI_C2M"
 		(shape input)
-		(at 304.165 143.51 0)
+		(at 233.68 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6130,7 +6055,7 @@
 	)
 	(hierarchical_label "MIO37"
 		(shape input)
-		(at 185.42 143.51 0)
+		(at 114.3 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6141,7 +6066,7 @@
 	)
 	(hierarchical_label "~{PS_SRST_C2M}"
 		(shape input)
-		(at 247.65 148.59 0)
+		(at 176.53 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6152,7 +6077,7 @@
 	)
 	(hierarchical_label "JTAG_TCK_C2M"
 		(shape input)
-		(at 304.165 138.43 0)
+		(at 233.68 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6163,7 +6088,7 @@
 	)
 	(hierarchical_label "JTAG_TDO_M2C"
 		(shape input)
-		(at 304.165 140.97 0)
+		(at 233.68 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6174,7 +6099,7 @@
 	)
 	(hierarchical_label "MIO36"
 		(shape input)
-		(at 185.42 138.43 0)
+		(at 114.3 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6185,7 +6110,7 @@
 	)
 	(hierarchical_label "JTAG_TMS_C2M"
 		(shape input)
-		(at 304.165 135.89 0)
+		(at 233.68 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6196,7 +6121,7 @@
 	)
 	(symbol
 		(lib_id "kria-k26-devboard:GND")
-		(at 297.18 166.37 0)
+		(at 226.06 124.46 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6206,30 +6131,33 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000062c6054e")
-		(property "Reference" "#PWR063"
-			(at 297.18 172.72 0)
+		(property "Reference" "#PWR63"
+			(at 217.17 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "GND"
-			(at 299.085 170.18 0)
+			(at 228.092 129.286 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
-				(justify left)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" ""
-			(at 288.29 173.99 0)
+			(at 217.17 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6242,7 +6170,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 288.29 179.07 0)
+			(at 217.17 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6255,7 +6183,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 297.18 166.37 0)
+			(at 226.06 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6266,7 +6194,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 288.29 173.99 0)
+			(at 217.17 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6279,7 +6207,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 288.29 176.53 0)
+			(at 217.17 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6297,7 +6225,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/00000000-0000-0000-0000-0000625b0244"
-					(reference "#PWR063")
+					(reference "#PWR63")
 					(unit 1)
 				)
 			)
@@ -6305,7 +6233,7 @@
 	)
 	(symbol
 		(lib_id "kria-k26-devboard:PinHeader_2x7_P2mm_Drill1mm_Shrouded")
-		(at 234.95 133.35 0)
+		(at 163.83 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6315,7 +6243,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000064a16d7f")
 		(property "Reference" "J5"
-			(at 240.03 127.635 0)
+			(at 168.91 85.725 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6325,7 +6253,7 @@
 			)
 		)
 		(property "Value" "PinHeader_2x7_P2mm_Drill1mm_Shrouded"
-			(at 260.35 138.43 0)
+			(at 189.23 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6338,7 +6266,7 @@
 			)
 		)
 		(property "Footprint" "kria-k26-devboard-footprints:PinHeader_2x7_P2mm_Drill1mm_Shrouded"
-			(at 260.35 140.97 0)
+			(at 189.23 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6351,7 +6279,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/878322620_sd.pdf"
-			(at 260.35 143.51 0)
+			(at 189.23 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6364,7 +6292,7 @@
 			)
 		)
 		(property "Description" "Pin Header, Wire-to-Board, 2 mm, 2 Rows, 14 Contacts, Surface Mount Straight, Milli-Grid 87832"
-			(at 234.95 133.35 0)
+			(at 163.83 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6375,7 +6303,7 @@
 			)
 		)
 		(property "MPN" "0878311420"
-			(at 260.35 146.05 0)
+			(at 189.23 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6387,7 +6315,7 @@
 			)
 		)
 		(property "Manufacturer" "Molex"
-			(at 260.35 148.59 0)
+			(at 189.23 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6400,7 +6328,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 260.35 151.13 0)
+			(at 189.23 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6413,7 +6341,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 260.35 153.67 0)
+			(at 189.23 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6477,184 +6405,8 @@
 		)
 	)
 	(symbol
-		(lib_id "kria-k26-devboard:C_100n_0402")
-		(at 253.365 121.92 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "00000000-0000-0000-0000-000064a686bf")
-		(property "Reference" "C43"
-			(at 256.54 123.1962 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C_100n_0402"
-			(at 249.555 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "kria-k26-devboard-footprints:C_0402_1005Metric"
-			(at 240.665 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/products/productdetail?partno=GRM155R61H104KE14%23"
-			(at 238.125 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Description" "SMD Multilayer Ceramic Capacitor, 0.1 µF, 50 V, 0402 [1005 Metric], ± 10%, X5R, GRM Series"
-			(at 253.365 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 233.045 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MPN" "GRM155R61H104KE14D"
-			(at 235.585 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Val" "100n"
-			(at 256.54 125.7363 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 230.505 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 227.965 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 225.425 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Dielectric" "X5R"
-			(at 222.885 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "1"
-			(uuid "ad4c83dc-dae7-43a4-be1d-29f05e8b2792")
-		)
-		(pin "2"
-			(uuid "d49b83d9-8a47-473e-9a1f-76a73f7a71e4")
-		)
-		(instances
-			(project "kria-k26-devboard"
-				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/00000000-0000-0000-0000-0000625b0244"
-					(reference "C43")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "kria-k26-devboard:GND")
-		(at 253.365 127 0)
+		(at 181.61 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6664,30 +6416,32 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "00000000-0000-0000-0000-000064a85157")
-		(property "Reference" "#PWR062"
-			(at 253.365 133.35 0)
+		(property "Reference" "#PWR62"
+			(at 190.5 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "GND"
-			(at 255.27 128.2699 0)
+			(at 181.61 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 262.255 134.62 0)
+			(at 190.5 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6700,7 +6454,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.255 139.7 0)
+			(at 190.5 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6713,7 +6467,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 253.365 127 0)
+			(at 181.61 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6724,7 +6478,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 262.255 134.62 0)
+			(at 190.5 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6737,7 +6491,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 262.255 137.16 0)
+			(at 190.5 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6755,7 +6509,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/00000000-0000-0000-0000-0000625b0244"
-					(reference "#PWR062")
+					(reference "#PWR62")
 					(unit 1)
 				)
 			)
@@ -6763,7 +6517,7 @@
 	)
 	(symbol
 		(lib_id "kria-k26-devboard:GND")
-		(at 232.41 151.13 0)
+		(at 161.29 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6773,30 +6527,32 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "00000000-0000-0000-0000-000064bc5e04")
-		(property "Reference" "#PWR061"
-			(at 232.41 157.48 0)
+		(property "Reference" "#PWR61"
+			(at 170.18 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "GND"
-			(at 234.95 152.3999 0)
+			(at 161.29 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 241.3 158.75 0)
+			(at 170.18 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6809,7 +6565,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 163.83 0)
+			(at 170.18 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6822,7 +6578,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 232.41 151.13 0)
+			(at 161.29 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6833,7 +6589,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 241.3 158.75 0)
+			(at 170.18 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6846,7 +6602,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 241.3 161.29 0)
+			(at 170.18 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6864,7 +6620,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/00000000-0000-0000-0000-0000625b0244"
-					(reference "#PWR061")
+					(reference "#PWR61")
 					(unit 1)
 				)
 			)
@@ -6872,7 +6628,7 @@
 	)
 	(symbol
 		(lib_id "kria-k26-devboard:TPD4E05U06QDQARQ1")
-		(at 279.4 149.86 90)
+		(at 208.28 107.95 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6883,7 +6639,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000683cf833")
 		(property "Reference" "U13"
-			(at 284.48 163.195 90)
+			(at 213.36 121.285 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6893,7 +6649,7 @@
 			)
 		)
 		(property "Value" "TPD4E05U06QDQARQ1"
-			(at 297.18 157.48 0)
+			(at 226.06 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6905,7 +6661,7 @@
 			)
 		)
 		(property "Footprint" "kria-k26-devboard-footprints:USON-10_2.5x1mm_P0.5mm"
-			(at 284.48 173.99 0)
+			(at 213.36 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6918,7 +6674,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06-q1.pdf?HQS=dis-mous-null-mousermode-dsf-pf-null-wwe&ts=1663591265741&ref_url=https%253A%252F%252Fwww.mouser.com%252F"
-			(at 287.02 173.99 0)
+			(at 215.9 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6931,7 +6687,7 @@
 			)
 		)
 		(property "Description" "ESD protection"
-			(at 279.4 149.86 0)
+			(at 208.28 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6942,7 +6698,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 289.56 173.99 0)
+			(at 218.44 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6955,7 +6711,7 @@
 			)
 		)
 		(property "MPN" "TPD4E05U06QDQARQ1"
-			(at 292.1 173.99 0)
+			(at 220.98 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6968,7 +6724,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 294.64 173.99 0)
+			(at 223.52 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6981,7 +6737,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 297.18 173.99 0)
+			(at 226.06 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7033,8 +6789,252 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 181.61 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1e9455c6-d7d3-44a9-8f6e-ab2908838d50")
+		(property "Reference" "C195"
+			(at 184.15 81.2799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 184.15 83.8199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.61 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 181.61 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a0418b40-337a-4a0c-8b75-36ddbbe1daff")
+		)
+		(pin "1"
+			(uuid "85504055-188c-4453-b028-5544661f2bb5")
+		)
+		(instances
+			(project "kria-k26-devboard"
+				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/00000000-0000-0000-0000-0000625b0244"
+					(reference "C195")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 63.5 100.33 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "50bae7c5-4f0f-4c2c-9c4a-09f21eda4170")
+		(property "Reference" "J3"
+			(at 63.5 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 63.5 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 63.5 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 63.5 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ba8e0a7c-a479-47fe-ad16-f6cdc2529d99")
+		)
+		(pin "1"
+			(uuid "b9442c22-8907-4d79-a7f5-35cd113aa6b2")
+		)
+		(pin "3"
+			(uuid "c7ad67ef-87f9-48d1-9827-296d1bd88a85")
+		)
+		(instances
+			(project "kria-k26-devboard"
+				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/00000000-0000-0000-0000-0000625b0244"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 71.12 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6b2d3a8d-c5d0-47dd-9e96-5567d223e089")
+		(property "Reference" "#PWR074"
+			(at 71.12 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 71.12 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e8669606-ea77-456c-aba9-d0cc7746387c")
+		)
+		(instances
+			(project "kria-k26-devboard"
+				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/00000000-0000-0000-0000-0000625b0244"
+					(reference "#PWR074")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Logic_LevelTranslator:TXS0102DCU")
-		(at 167.64 140.97 0)
+		(at 96.52 99.06 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7045,7 +7045,7 @@
 		(dnp no)
 		(uuid "a1e99a05-ef9f-4282-bfb9-eca5f9cda496")
 		(property "Reference" "U12"
-			(at 165.4967 153.67 0)
+			(at 94.3767 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7056,7 +7056,7 @@
 			)
 		)
 		(property "Value" "TXS0102DCU"
-			(at 165.4967 156.21 0)
+			(at 94.3767 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7067,7 +7067,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
-			(at 167.64 154.94 0)
+			(at 96.52 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7078,7 +7078,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/txs0102"
-			(at 167.64 141.478 0)
+			(at 96.52 99.568 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7089,7 +7089,7 @@
 			)
 		)
 		(property "Description" "2-Bit Bidirectional Voltage-Level Shifter for Open-Drain and Push-Pull Application, VSSOP-8"
-			(at 167.64 140.97 0)
+			(at 96.52 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7133,147 +7133,8 @@
 		)
 	)
 	(symbol
-		(lib_id "kria-k26-devboard:PinHeader_1x2_P2.54mm_Drill1.02mm")
-		(at 138.43 139.7 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b6bbc240-5126-461e-834a-79749a152762")
-		(property "Reference" "J4"
-			(at 134.62 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "PinHeader_1x2_P2.54mm_Drill1.02mm"
-			(at 134.62 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "kria-k26-devboard-footprints:PinHeader_1x2_P2.54mm_Drill1.02mm"
-			(at 118.11 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/2/181/M20-999-1218971.pdf"
-			(at 118.11 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Description" "Pin Header, Signal, Wire-to-Board, 2.54 mm, 1 Rows, 2 Contacts, Through Hole Straight, KK 254 6373"
-			(at 138.43 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "M20-9990246"
-			(at 118.11 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Manufacturer" "Molex"
-			(at 118.11 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 118.11 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 118.11 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "2"
-			(uuid "6219406f-0418-4aa1-b6dd-58959587cdf7")
-		)
-		(pin "1"
-			(uuid "7b5e5d2f-6c1e-485e-a8a0-73a32a263826")
-		)
-		(instances
-			(project "kria-k26-devboard"
-				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/00000000-0000-0000-0000-0000625b0244"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 167.64 160.02 0)
+		(at 96.52 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7283,8 +7144,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df4966b7-ce23-4adf-802b-65213cbb96fa")
-		(property "Reference" "#PWR060"
-			(at 167.64 166.37 0)
+		(property "Reference" "#PWR60"
+			(at 96.52 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7295,18 +7156,17 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 161.2899 0)
+			(at 96.52 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 167.64 160.02 0)
+			(at 96.52 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7317,7 +7177,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 160.02 0)
+			(at 96.52 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7328,7 +7188,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 167.64 160.02 0)
+			(at 96.52 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7344,7 +7204,7 @@
 		(instances
 			(project "kria-k26-devboard"
 				(path "/c38c692d-dd84-4abf-ab35-63104b24d124/00000000-0000-0000-0000-0000625b0244"
-					(reference "#PWR060")
+					(reference "#PWR60")
 					(unit 1)
 				)
 			)
